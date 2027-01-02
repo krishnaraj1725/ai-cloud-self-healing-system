@@ -25,10 +25,24 @@ pipeline {
                     set -eu
                     java -version
                     mvn -version
+                    python3 --version
                     docker info
                     minikube status
                     kubectl get nodes
                 '''
+            }
+        }
+
+        stage('Python AI Tests') {
+            steps {
+                dir('ai-engine') {
+                    sh '''
+                        set -eu
+                        python3 -m venv .venv
+                        .venv/bin/python -m pip install -r requirements.txt
+                        .venv/bin/python -m pytest tests/ -v
+                    '''
+                }
             }
         }
 
