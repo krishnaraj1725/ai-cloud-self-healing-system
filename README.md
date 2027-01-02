@@ -388,3 +388,24 @@ Project Repository: https://github.com/krishnaraj1725/ai-cloud-self-healing-syst
 ---
 
 *Built as a hands-on DevOps, cloud monitoring, AI, and infrastructure automation portfolio project.*
+## Project Screenshots
+
+### 1. Grafana Monitoring Dashboard
+
+![Grafana Dashboard](screenshots/01-grafana-dashboard.png)
+
+### 2. Jenkins CI/CD Pipeline
+
+![Jenkins Pipeline](screenshots/02-jenkins-pipeline.png)
+
+### 3. Kubernetes Deployment
+
+![Kubernetes Deployment](screenshots/03-kubernetes-deployment.png)
+
+### 4. Python AI Engine API
+
+![AI Engine API](screenshots/04-ai-engine-api.png)
+
+### 5. GitHub Repository
+
+![GitHub Repository](screenshots/05-github-project.png)
