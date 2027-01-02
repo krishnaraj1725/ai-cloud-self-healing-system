@@ -1,25 +1,36 @@
 
 apiVersion: apps/v1
 kind: Deployment
+
 metadata:
   name: cloud-backend
   namespace: cloud-monitoring
+
 spec:
   replicas: 1
+
   selector:
     matchLabels:
       app: cloud-backend
+
   template:
     metadata:
       labels:
         app: cloud-backend
+
     spec:
       containers:
         - name: backend
           image: ai-cloud-self-healing-backend:v1
           imagePullPolicy: Never
+
+          env:
+            - name: AI_ENGINE_URL
+              value: "http://10.57.185.235:8000"
+
           ports:
             - containerPort: 8080
+
           resources:
             requests:
               cpu: "100m"
