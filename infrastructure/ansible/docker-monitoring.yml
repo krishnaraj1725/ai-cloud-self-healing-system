@@ -1,0 +1,17 @@
+
+---
+- name: Manage Nginx Docker Container
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Ensure Nginx container is running
+      community.docker.docker_container:
+        name: terraform-nginx
+        image: nginx:latest
+        docker_host: "unix:///Users/krishnarajc/.docker/run/docker.sock"
+        state: started
+        ports:
+          - "8085:80"
+        restart_policy: unless-stopped
